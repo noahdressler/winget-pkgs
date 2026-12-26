@@ -1,0 +1,25 @@
+# Created with YamlCreate.ps1 Dumplings Mod
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: RibbonSoft.QCAD.Trial
+PackageVersion: 27.1.0
+PackageLocale: en-US
+Publisher: RibbonSoft GmbH
+PublisherUrl: https://qcad.org/
+PublisherSupportUrl: https://qcad.org/en/contact/
+PrivacyUrl: https://qcad.org/en/privacy-policy/
+PackageName: QCAD Trial
+PackageUrl: https://qcad.org/en/download/
+License: Proprietary
+LicenseUrl: https://qcad.org/en/license/
+ShortDescription: A professional 2D CAD system for everyone
+Description: QCAD is a professional 2D CAD system for everyone. With a clean interface and powerful tools, it’s the perfect solution for your design needs. QCAD works on Windows, macOS and Linux and reads and writes the DXF and DWG formats. This package is the trial version of QCAD Professional.
+Tags:
+- 2d
+- cad
+- drawing
+- dwg
+- dxf
+ReleaseNotesUrl: https://qcad.org/en/changelog/#v27.1.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
